@@ -1,0 +1,10 @@
+# Sovereign ASI & The Organic Khalifa
+
+*Engineered in Japan for GCC Sovereign R&D — Modeling Landauer Memory Pruning, Fractal Viscoelasticity, and Optimal State Extraction in Haskell.*
+
+## Core Concepts
+- **Organic Khalifa Intuition (SemanticSeed)**: Prunes 99.9% of combinatorial search noise prior to RAM allocation, minimizing thermodynamic erasure loss (Landauer's Principle).
+- **Hierarchical Fractal Viscoelasticity**: Contrasts self-healing organic fractal polymers (cellulose/wood) against brittle inorganic crystal lattices under physical surge stress.
+
+## Quick Start
+Run via interpreter: runghc KhalifaFitnessExtractor.hs
