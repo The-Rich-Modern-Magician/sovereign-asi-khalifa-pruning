@@ -8,3 +8,5 @@
 
 ## Quick Start
 Run via interpreter: runghc KhalifaFitnessExtractor.hs
+
+https://dev.to/therichmodernmagician/sovereign-asi-the-organic-khalifa-thermodynamics-of-resistance-and-math-art-as-optimal-state-49pj
