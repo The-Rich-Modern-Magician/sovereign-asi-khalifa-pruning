@@ -9,4 +9,10 @@
 ## Quick Start
 Run via interpreter: runghc KhalifaFitnessExtractor.hs
 
-https://dev.to/therichmodernmagician/sovereign-asi-the-organic-khalifa-thermodynamics-of-resistance-and-math-art-as-optimal-state-49pj
+---
+
+📝 **Read Full Trilingual Paper on DEV Community:**
+[Sovereign ASI & The Organic Khalifa: Thermodynamics of Resistance and Math Art as Optimal State Extraction](https://dev.to/therichmodernmagician/sovereign-asi-the-organic-khalifa-thermodynamics-of-resistance-and-math-art-as-optimal-state-49pj)
+
+🔗 **Official Hub & Sovereign Engine IP:**
+[The Rich Modern Magician Official | Linktree](https://linktr.ee/therichmodernmagician)
